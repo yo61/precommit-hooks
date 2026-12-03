@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/yo61/precommit-hooks/compare/v0.1.3...v0.1.4) (2026-12-03)
+
+
+### Dependencies
+
+* Bump the uv-production group with 2 updates ([#19](https://github.com/yo61/precommit-hooks/issues/19)) ([162f369](https://github.com/yo61/precommit-hooks/commit/162f3694bd558e03117c5ac4437e9de632156fba))
+
 ## [0.1.3](https://github.com/yo61/precommit-hooks/compare/v0.1.2...v0.1.3) (2026-11-26)
 
 
