@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/yo61/precommit-hooks/compare/v0.1.6...v0.1.7) (2026-12-24)
+
+
+### Dependencies
+
+* Bump cyclopts from 5.7.3 to 5.7.6 in the uv-production group ([#41](https://github.com/yo61/precommit-hooks/issues/41)) ([ec7f6cf](https://github.com/yo61/precommit-hooks/commit/ec7f6cf540656e5832e7d7c9f3551fec63e2d779))
+
 ## [0.1.6](https://github.com/yo61/precommit-hooks/compare/v0.1.5...v0.1.6) (2026-12-17)
 
 
