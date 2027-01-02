@@ -1,5 +1,5 @@
 [tools]
-uv = "0.13"
+uv = "0.14"
 # Exact, so Renovate's mise manager opens a PR per release. uv is a range on purpose: see
 # required-version in pyproject.toml.
 task = "3.55.0"
